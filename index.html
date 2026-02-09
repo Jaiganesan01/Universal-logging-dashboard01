@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard | Universal Logging</title>
+    <link rel="stylesheet" href="/static/style.css">
+
+    <!-- prevent cache -->
+    <meta http-equiv="Cache-Control" content="no-store" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Universal Logging Dashboard</div>
+    <div class="user-info">
+        Logged in as <b>{{ user }}</b> |
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<!-- DASHBOARD CONTENT -->
+<div class="container">
+    <h2>Live Device Logs</h2>
+    <p class="subtitle">Monitoring logs from your registered device</p>
+
+    <div class="controls">
+        <label>Filter by Level:</label>
+        <select id="levelFilter" onchange="loadLogs()">
+            <option value="">All</option>
+            <option>INFO</option>
+            <option>WARNING</option>
+            <option>ERROR</option>
+        </select>
+    </div>
+
+    <div class="table-card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Application</th>
+                    <th>Level</th>
+                    <th>Message</th>
+                </tr>
+            </thead>
+            <tbody id="logTable"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>

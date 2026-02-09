@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Verify OTP | Universal Logging Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="login-page">
+
+<div class="login-card">
+    <h1>OTP Verification</h1>
+    <p class="login-subtitle">Enter the OTP sent to you</p>
+
+    <form method="POST">
+        <div class="input-group">
+            <label>One-Time Password</label>
+            <input type="text" name="otp" placeholder="Enter OTP" required>
+        </div>
+
+        <button type="submit">Verify OTP</button>
+    </form>
+
+    <p class="footer-text">
+        OTP expires in 60 seconds
+    </p>
+</div>
+
+</body>
+</html>
